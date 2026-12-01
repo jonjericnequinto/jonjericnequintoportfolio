@@ -8,10 +8,32 @@ body{
     font-family: system-ui, sans-serif;
     line-height: 1.6;
     color: #030020;
-    max-width: 800px;
+    max-width: 1600px;
     margin: 0 auto;
     padding: 2rem 1rem;
     background-color: aliceblue;
+
+    background-image: url('images/background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Keeps the background fixed while scrolling */
+}
+
+@media (max-width: 768px) {
+  body {
+    background-image: url('images/backgroundRotate.png');
+  }
+}
+
+.curved-box {
+
+  border: 2px solid #333333; 
+  border-radius: 16px; 
+  padding: 20px;
+  
+  background-color: rgba(255, 255, 255, 0.8);
+
 }
 
 header{
@@ -42,3 +64,22 @@ email-link{
 email-link:hover{
     text-decoration: underline;
 }
+
+/* simple animations */
+
+.text-inner {
+  overflow: hidden;
+}
+
+.text-transition {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.3s ease, opacity 0.3s ease;
+}
+
+.text-transition.is-visible {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
