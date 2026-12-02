@@ -4,20 +4,92 @@
     padding: 0;
 }
 
-body{
-    font-family: system-ui, sans-serif;
-    line-height: 1.6;
-    color: #030020;
-    max-width: 1600px;
-    margin: 0 auto;
-    padding: 2rem 1rem;
-    background-color: aliceblue;
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 0 20px;
+}
 
-    background-image: url('images/background.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed; /* Keeps the background fixed while scrolling */
+.navbarmenu {
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  display: block;
+  color: #f2f2f2;
+  text-decoration: none;
+  padding: 16px;
+}
+
+.nav-links a:hover {
+  background-color: #555;
+}
+
+.nav-links a.active {
+  background-color: #04aa6d;
+  color: #fff;
+}
+
+.pic-divider {
+  display: flex;
+  justify-content: normal;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.pic-divider-center {
+  display: flex;
+  justify-content: center; /* Centers items horizontally */
+  align-items: center;     /* Centers items vertically */
+  padding: 20px;
+}
+
+.header-text h1,
+.header-text p {
+  margin: 0;
+}
+
+.header-text p {
+  margin-top: 5px;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #333;
+}
+
+body{
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #030020;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background-color: aliceblue;
+
+  background-image: url('images/background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 @media (max-width: 768px) {
@@ -43,13 +115,13 @@ header{
 }
 
 h2{
-    margin-bottom: 1rem;
+    margin-bottom: .5rem;
 }
 
 section{
     margin-bottom: 3rem;
     border-bottom: 1px solid #ddd;
-    padding-bottom: 1.5rem;
+    padding-bottom: 1rem;
 }
 
 .paragraph-1{ /* for indent */
@@ -72,14 +144,45 @@ email-link:hover{
 }
 
 .text-transition {
-  display: grid;
+  display: inline-grid;
   grid-template-rows: 0fr;
+  grid-template-columns: 0fr;
   opacity: 0;
-  transition: grid-template-rows 0.3s ease, opacity 0.3s ease;
+  transition: 
+    grid-template-rows 0.3s ease 0s, 
+    grid-template-columns 0.3s ease 0.3s, 
+    opacity 0.3s ease 0.3s;
 }
 
 .text-transition.is-visible {
   grid-template-rows: 1fr;
+  grid-template-columns: 1fr;
   opacity: 1;
+  transition: 
+    grid-template-columns 0.1s ease 0s, 
+    grid-template-rows 0.3s ease 0.3s, 
+    opacity 0.3s ease 0s;
+}
+
+.toggle-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #333;
+  line-height: 1;
+}
+
+.button-border{
+  border: 2px solid #333333; 
+  border-radius: 16px;
+
+  width: fit-content;
+  overflow: hidden;
+  min-width: 3rem;
+
+  padding-left: 1rem;
 }
 

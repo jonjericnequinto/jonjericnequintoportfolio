@@ -6,15 +6,27 @@
     <title>Jon Jeric Nequinto | Portfolio</title>
     <link rel="stylesheet" href="styleFormat.css">
 </head>
-<body>
+<body id="home">
+
+    <nav class="navbar">
+    <a href="#" class="navbarmenu"></a>
+    <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="cv_jonjericnequinto/JonJericNequintoCV.pdf" download="JonJericNequintoCV.pdf">Open CV</a></li>
+    </ul>
+    </nav>
 
     <div class="curved-box">
-        <header>
-            <h1> Hello, I am Jon Jeric Nequinto</h1>
-            <p>Software Engineer</p>
+        <header class="pic-divider-center">
+            <div>
+                <h1> Hello, I am Jon Jeric Nequinto</h1>
+                <p>Software Engineer</p>
+            </div>
+            <img src="images/JonJericNequinto.jpg" alt="picture" class="profile-pic">
         </header>
-        <main>
-            <section id="summary" >
+        <main id="contact">
+            <section id="summary">
                 <h2>PROFESSIONAL SUMMARY</h2>
                 <p>Software Engineer and IT Consultant with over 8 years of 
                 experience in software development, application support, 
@@ -26,10 +38,16 @@
                 </p>
             </section>
 
-            <section id="contactInfo" >
+            <section id="contactInfo">
                 <h2>Contact</h2>
-                <p>Mobile: +639652808707</p>
-                <p>Email: <email-link href="jonjericnequinto@gmail.com">jonjericnequinto@gmail.com</email-link></p>
+                    <div class="pic-divider">
+                    <img id="anim" src="images/contact1.png" width="100" height="100" alt="Animation">
+                    <div>
+                        
+                        <p>Mobile: +639652808707</p>
+                        <p>Email: <email-link href="jonjericnequinto@gmail.com">jonjericnequinto@gmail.com</email-link></p>
+                    </div>
+                </div>
             </section>
 
             <section id="Certification" >
@@ -57,69 +75,77 @@
 
                 <h3>Specialist – Game Software | Empire Shared Services Philippines Inc.</h3>
                 <p>November 2024 – August 2026 </p>
-                <button id="expEmpireBtm">Details</button>
-                <div class="text-transition" id="expEmpireText">
-                    <div class="text-inner">    
-                        <p class="paragraph-1">
-                            - Monitored game software performance and ensured smooth operation of casino games.<br>
-                            - Investigated, documented, and escalated bugs, and technical issues.<br>
-                            - Performed game testing to maintain game standards.<br>
-                            - Analyzed game design and verified compliance with the company requirements and regulations.<br>
-                            - Assisted in troubleshooting software, network, and system-related issues affecting game performance.<br>
-                            - Coordinated with other teams including game design, audio, graphics, and QA, to deliver features aligned with project specifications.<br>
-                            - Maintained reports of incidents, software improvements, and testing outcomes.<br>
-                            - Monitored game data and system logs to identify irregularities and performance issues.<br>
-                            - Verified the accuracy of game features, RTP, configurations, and software deployments.<br>
-                            - Contributed to process improvement initiatives to enhance software reliability and user experience.<br>
-                        </p>
+                <div class="button-border">
+                    <button id="expEmpireBtm" class="toggle-btn" expanded="false">+</button>
+                    <div class="text-transition" id="expEmpireText">
+                        <div class="text-inner">    
+                            <p class="paragraph-1">
+                                - Monitored game software performance and ensured smooth operation of casino games.<br>
+                                - Investigated, documented, and escalated bugs, and technical issues.<br>
+                                - Performed game testing to maintain game standards.<br>
+                                - Analyzed game design and verified compliance with the company requirements and regulations.<br>
+                                - Assisted in troubleshooting software, network, and system-related issues affecting game performance.<br>
+                                - Coordinated with other teams including game design, audio, graphics, and QA, to deliver features aligned with project specifications.<br>
+                                - Maintained reports of incidents, software improvements, and testing outcomes.<br>
+                                - Monitored game data and system logs to identify irregularities and performance issues.<br>
+                                - Verified the accuracy of game features, RTP, configurations, and software deployments.<br>
+                                - Contributed to process improvement initiatives to enhance software reliability and user experience.<br>
+                            </p>
+                        </div>
                     </div>
                 </div>
 
                 <h3>Application Systems Engineer / Consultant | WeServ Systems International Inc.</h3>
                 <p>October 2023 – October 2024</p>
-                <button id="expFujitsuBtm">Details</button>
-                <div class="text-transition" id="expFujitsuText">
-                    <div class="text-inner">    
-                        <p class="paragraph-1">
-                            - Configured, maintained, and supported enterprise software applications and systems to ensure reliable performance.<br>
-                            - Supported system updates and implementation activities for clients.<br>
-                            - Investigated and resolved application issues, defects, and performance problems.<br>
-                            - Reviewed processes and quality standards to ensure compliance.<br>
-                            - Collaborated with project teams, developers, testers, and clients to deliver solutions according to project timelines.<br>
-                            - Monitored project deliverables and communicated risks, issues, and status updates to project manager.<br>
-                        </p>
+                <div class="button-border">
+                    <button id="expFujitsuBtm" class="toggle-btn" expanded="false">+</button>
+                    <div class="text-transition" id="expFujitsuText">
+                        <div class="text-inner">    
+                            <p class="paragraph-1">
+                                - Configured, maintained, and supported enterprise software applications and systems to ensure reliable performance.<br>
+                                - Supported system updates and implementation activities for clients.<br>
+                                - Investigated and resolved application issues, defects, and performance problems.<br>
+                                - Reviewed processes and quality standards to ensure compliance.<br>
+                                - Collaborated with project teams, developers, testers, and clients to deliver solutions according to project timelines.<br>
+                                - Monitored project deliverables and communicated risks, issues, and status updates to project manager.<br>
+                            </p>
+                        </div>
                     </div>
                 </div>
 
                 <h3>Programmer | Aruze Global Shared Services</h3>
                 <p>May 2019 – September 2021</p>
-                <button id="expAruzeBtm">Details</button>
-                <div class="text-transition" id="expAruzeText">
-                    <div class="text-inner">    
-                        <p class="paragraph-1">
-                            - Developed casino reel games using C/C++ in a Linux environment.<br>
-                            - Implemented game features, graphics, audio assets, and mathematical calculations in accordance with game design specifications.<br>
-                            - Performed extensive testing and validation of game simulations, payout calculations, and game logic to ensure accuracy and compliance with regulatory and design requirements.<br>
-                            - Collaborated with designers and development teams to deliver high-quality gaming applications and enhancements.<br>
-                            - Analyzed and resolved software defects, ensuring game stability and performance.<br>
-                        </p>
+                <div class="button-border">
+                    <button id="expAruzeBtm" class="toggle-btn" expanded="false">+</button>
+                    <div class="text-transition" id="expAruzeText">
+                        <div class="text-inner">    
+                            <p class="paragraph-1">
+                                - Developed casino reel games using C/C++ in a Linux environment.<br>
+                                - Implemented game features, graphics, audio assets, and mathematical calculations in accordance with game design specifications.<br>
+                                - Performed extensive testing and validation of game simulations, payout calculations, and game logic to ensure accuracy and compliance with regulatory and design requirements.<br>
+                                - Collaborated with designers and development teams to deliver high-quality gaming applications and enhancements.<br>
+                                - Analyzed and resolved software defects, ensuring game stability and performance.<br>
+                            </p>
+                        </div>
                     </div>
                 </div>
 
                 <h3>School Clerk | Patimbao Elementary School</h3>
                 <p>November 2017 –December 2018</p>
-                <button id="expPatimbaoBtm">Details</button>
-                <div class="text-transition" id="expPatimbaoText">
-                    <div class="text-inner">    
-                        <p class="paragraph-1">
-                            - Assisted students, parents, teachers, and visitors with inquiries and requests.<br>
-                            - Handled filing systems and ensured the confidentiality of records.<br>
-                            - Supported school administrators in daily office operations and administrative tasks.<br>
-                            - Assisted in the preparation of certificates, transcripts, and other school-related documents.<br>
-                            - Operated office equipment such as computers, printers, photocopiers, and scanners.<br>
-                            - Performed data entry using Microsoft Word, Excel, and school information systems.<br>
-                            - Received and distributed official documents and memoranda.<br>
-                        </p>
+                <div class="button-border">
+                    <button id="expPatimbaoBtm" class="toggle-btn" expanded="false">+</button>
+                    <div class="text-transition" id="expPatimbaoText">
+                        <div class="text-inner">    
+                            <p class="paragraph-1">
+                                - Assisted students, parents, teachers, and visitors with inquiries and requests.<br>
+                                - Handled filing systems and ensured the confidentiality of records.<br>
+                                - Supported school administrators in daily office operations and administrative tasks.<br>
+                                - Assisted in the preparation of certificates, transcripts, and other school-related documents.<br>
+                                - Operated office equipment such as computers, printers, photocopiers, and scanners.<br>
+                                - Performed data entry using Microsoft Word, Excel, and school information systems.<br>
+                                - Received and distributed official documents and memoranda.<br>
+                            </p>
+                        </div>
                     </div>
                 </div>
 
